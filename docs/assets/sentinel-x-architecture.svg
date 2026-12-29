@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-labelledby="title desc">
+<title id="title">SENTINEL X | Explainable video anomaly detection</title><desc id="desc">Academic project pipeline: video frames, YOLOv8 detection or HOG fallback, multi-object tracking, loitering and abandoned-object detection and optical-flow movement analysis, contextual risk scoring, explainable alerts and human review dashboard.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100d15"/><stop offset="1" stop-color="#25121e"/></linearGradient><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8" fill="#fb7185"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fb7185" stroke-opacity=".035"/></pattern></defs>
+<rect width="960" height="350" rx="14" fill="url(#bg)"/><rect width="960" height="350" rx="14" fill="url(#grid)"/><rect x="1" y="1" width="958" height="348" rx="14" fill="none" stroke="#592235"/>
+<g font-family="Arial,sans-serif">
+<text x="24" y="31" font-size="24" font-weight="700" fill="#fb7185">SENTINEL X</text><text x="936" y="29" text-anchor="end" font-family="monospace" font-size="11" fill="#c9a7b5">ACADEMIC PROJECT · COMPUTER VISION</text>
+<text x="24" y="48" fill="#d9b7c2" font-size="12">Context-aware video anomaly detection &amp; explainable decision support</text>
+<g fill="#23141f" stroke="#78304a"><rect x="24" y="66" width="284" height="62" rx="8"/><rect x="338" y="66" width="284" height="62" rx="8"/><rect x="652" y="66" width="284" height="62" rx="8"/></g>
+<g fill="#fff1f2" font-weight="bold" font-size="15"><text x="40" y="91">Video input</text><text x="354" y="91">Object detection</text><text x="668" y="91">Multi-object tracking</text></g>
+<g fill="#c9a7b5" font-size="12"><text x="40" y="110">CCTV footage → frame extraction</text><text x="354" y="110">YOLOv8 · HOG fallback</text><text x="668" y="110">IoU · centroids · track histories</text></g>
+<g stroke="#fb7185" fill="none" stroke-width="1.7" marker-end="url(#arrow)"><path d="M308 97H331"/><path d="M622 97H645"/><path d="M794 128V143H166V154"/><path d="M480 143V154"/><path d="M794 143V154"/></g>
+<g fill="#291521" stroke="#78304a"><rect x="24" y="157" width="284" height="62" rx="8"/><rect x="338" y="157" width="284" height="62" rx="8"/><rect x="652" y="157" width="284" height="62" rx="8"/></g>
+<g fill="#fda4af" font-weight="bold" font-size="14"><text x="40" y="181">Loitering analysis</text><text x="354" y="181">Abandoned-object analysis</text><text x="668" y="181">Unusual movement</text></g>
+<g fill="#d9b7c2" font-size="11.5"><text x="40" y="200">Zone-aware dwell time</text><text x="354" y="200">Object persistence &amp; context</text><text x="668" y="200">Optical flow · z-score</text></g>
+<g stroke="#fb7185" stroke-width="1.7" fill="none"><path d="M166 219V234H794V219"/><path d="M480 219V234"/><path d="M166 234V247" marker-end="url(#arrow)"/></g>
+<g fill="#23141f" stroke="#a61c43"><rect x="24" y="250" width="284" height="68" rx="8"/><rect x="338" y="250" width="284" height="68" rx="8"/><rect x="652" y="250" width="284" height="68" rx="8"/></g>
+<g fill="#fb7185" font-weight="bold" font-size="15"><text x="40" y="275">Contextual risk engine</text><text x="354" y="275">Explainable alerts</text><text x="668" y="275">Human review dashboard</text></g>
+<g fill="#d9b7c2" font-size="12"><text x="40" y="295">Zone context · score fusion</text><text x="354" y="295">Risk level · event evidence</text><text x="668" y="295">Streamlit · event log · feedback</text></g>
+<g stroke="#fb7185" fill="none" stroke-width="1.7" marker-end="url(#arrow)"><path d="M308 284H331"/><path d="M622 284H645"/></g>
+<text x="24" y="337" font-family="monospace" font-size="10" fill="#b997a5">SYSTEM OVERVIEW · PYTHON / OPENCV / YOLOv8 / STREAMLIT</text>
+</g></svg>
